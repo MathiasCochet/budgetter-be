@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package budget.v1;
+
+// HealthResponse is the body of GET /health.
+message HealthResponse {
+  // "ok" when every dependency is reachable, "degraded" otherwise.
+  string status = 1;
+  // True when the API can reach Postgres.
+  bool database_ok = 2;
+}
