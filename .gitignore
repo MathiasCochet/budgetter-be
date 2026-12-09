@@ -1,0 +1,17 @@
+# Local
+.env
+*.local.env
+
+# Go
+bin/
+*.test
+coverage.out
+
+# Data
+pgdata/
+*.dump
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
